@@ -1,4 +1,4 @@
-FROM ghcr.io/usetrmnl/larapaper
+FROM ghcr.io/usetrmnl/larapaper:0.45.1
 
 #Switch to root to make 0-start.sh executable
 USER root 
