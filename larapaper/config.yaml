@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: Larapaper
-version: "0.31.0"
+version: "0.45.1"
 slug: homeassistant-larapaper
 description: BYOS for TRMNL
 url: "https://github.com/home-assistant/addons-example/tree/main/example"
